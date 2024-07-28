@@ -12,10 +12,9 @@ import {
     TimeScale,
     PointElement
 } from 'chart.js';
-import 'chartjs-adapter-date-fns'; // Import date-fns adapter
-import { format } from 'date-fns'; // Import format function from date-fns
+import 'chartjs-adapter-date-fns'; 
+import { format } from 'date-fns';
 
-// Register chart components
 ChartJS.register(LineElement, CategoryScale, LinearScale, Title, Tooltip, Legend, TimeScale, PointElement);
 
 const App = () => {
