@@ -1,0 +1,14 @@
+{
+  "name": "Crash Casino Game",
+  "short_name": "Crash Casino",
+  "description": "Place a bet, ride the multiplier curve and cash out before it crashes — a provably fair crash game.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#0f0f23",
+  "background_color": "#0f0f23",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

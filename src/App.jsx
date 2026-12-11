@@ -13,16 +13,12 @@ import {
   randomHex,
 } from './lib/crash';
 
+// Brand logo (public/favicon.svg — same artwork as the tab icon). BASE_URL
+// keeps the path correct both in dev ('/') and on GitHub Pages ('/crash-game/').
+const LOGO_URL = `${import.meta.env.BASE_URL}favicon.svg`;
+
 // Decorative SVG icons (24px grid, 2px stroke) — hidden from assistive tech
 // wherever visible text already names the control.
-function TrendingIcon() {
-  return (
-    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-      <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
-      <polyline points="16 7 22 7 22 13" />
-    </svg>
-  );
-}
 
 function WalletIcon() {
   return (
@@ -203,9 +199,7 @@ export default function App() {
     <div className="app">
       <header className="app-header">
         <div className="brand">
-          <span className="brand-mark">
-            <TrendingIcon />
-          </span>
+          <img className="brand-logo" src={LOGO_URL} alt="" width="44" height="44" />
           <h1 className="brand-name">Crash Casino Game</h1>
         </div>
         <p className="balance-pill">

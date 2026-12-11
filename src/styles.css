@@ -94,15 +94,11 @@ input:focus-visible {
   gap: 12px;
 }
 
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.brand-logo {
   width: 44px;
   height: 44px;
+  flex: none;
   border-radius: 12px;
-  background: var(--color-primary);
-  color: #ffffff;
   box-shadow: 0 8px 20px rgba(124, 58, 237, 0.45);
 }
 
